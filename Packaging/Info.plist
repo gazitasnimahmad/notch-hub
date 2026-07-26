@@ -24,8 +24,6 @@
     <string>NotchHub shows a quick camera mirror preview when you open the Mirror tab.</string>
     <key>NSAppleEventsUsageDescription</key>
     <string>NotchHub controls Music, Spotify, or VLC to show what's playing and let you play/pause/skip from the notch.</string>
-    <key>NSLocationUsageDescription</key>
-    <string>NotchHub uses location access only to display your current Wi-Fi network name.</string>
     <key>NSHighResolutionCapable</key>
     <true/>
 </dict>
