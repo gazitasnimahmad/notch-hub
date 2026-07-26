@@ -1,0 +1,5 @@
+.build/
+.dmg-staging/
+*.app
+*.dmg
+.DS_Store
